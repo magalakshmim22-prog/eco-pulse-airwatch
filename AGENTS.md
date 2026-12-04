@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Sign-in is a browser-only demo session (src/lib/demo-auth.ts) for the hackathon showcase; replace with Lovable Cloud auth before real users. Why: no backend yet.
+- Form rules live in src/lib/validation.ts (zod) and are tested in src/test/validation.test.ts. Why: one source for client checks.
